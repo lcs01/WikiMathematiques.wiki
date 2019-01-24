@@ -1,2 +1,1 @@
 Welcome to the WikiMath-matiques wiki!
-math : factorielle En mathématiques, la factorielle d'un entier naturel n est le produit des nombres entiers strictement positifs inférieurs ou égaux à n. Cette opération est notée avec un point d'exclamation : n!
