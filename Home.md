@@ -1,1 +1,1 @@
-Welcome to the WikiMath-matiques wiki!
+[revenir au sommaire](https://github.com/lcs01/Wiki-Sommaire/wiki)
