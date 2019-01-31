@@ -1,0 +1,1 @@
+Le nombre d'or est une proportion, définie initialement en géométrie comme l'unique rapport a/b entre deux longueurs a et b telles que le rapport de la somme a + b des deux longueurs sur la plus grande soit égal à celui de la plus grande sur la plus petite c'est-à-dire lorsque.
